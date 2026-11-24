@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "public",
+  "proxy": { "entrypoint": "proxy.js" },
+  "functions": { "api/rewrite.js": { "maxDuration": 120 } }
+}
