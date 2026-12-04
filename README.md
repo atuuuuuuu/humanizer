@@ -6,7 +6,7 @@ Paste text, see which sentences read machine-made and why, then have Claude rewr
 
 ```sh
 npm install
-cp .env.example .env   # put your ANTHROPIC_API_KEY in it
+cp .env.example .env   # optional: ANTHROPIC_API_KEY; without it, rewrite runs `claude -p` on your Claude subscription
 npm start              # http://localhost:5177
 npm test
 ```
